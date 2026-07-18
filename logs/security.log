@@ -1,0 +1,10 @@
+2026-07-17 08:00:01 INFO User lawrence logged in
+2026-07-17 08:05:22 WARNING Failed login for admin
+2026-07-17 08:07:14 INFO User david logged in
+2026-07-17 08:10:42 ERROR Database connection failed
+2026-07-17 08:12:09 WARNING Failed login for root
+2026-07-17 08:15:55 INFO Backup completed
+2026-07-17 08:18:30 ERROR Disk almost full
+2026-07-17 08:22:40 WARNING Failed login for admin
+2026-07-17 08:30:00 INFO User mary logged out
+2026-07-17 08:35:15 ERROR Unauthorized access attempt

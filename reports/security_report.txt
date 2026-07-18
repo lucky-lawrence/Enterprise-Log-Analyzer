@@ -1,0 +1,12 @@
+
+===============================
+ENTERPRISE LOG ANALYZER REPORT
+===============================
+
+Total Logs :   10
+INFO : 4
+warning : 3
+ERROR : 3
+Failed Login : 3
+
+====================================
