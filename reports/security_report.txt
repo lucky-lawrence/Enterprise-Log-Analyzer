@@ -2,11 +2,11 @@
 ===============================
 ENTERPRISE LOG ANALYZER REPORT
 ===============================
-
-Total Logs :   10
+Security Risk : MEDIUM RISK
+Total Logs :   12
 INFO : 4
-warning : 3
+warning : 5
 ERROR : 3
-Failed Login : 3
-
+Failed Login : 5
+Targeted username : admin,root
 ====================================
